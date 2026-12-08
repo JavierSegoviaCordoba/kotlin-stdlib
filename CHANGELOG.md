@@ -14,10 +14,12 @@
 
 ### Removed
 
+- `macosX64`, `tvosX64`, `watchosArm32` and `watchosX64` targets
+
 ### Updated
 
 - `gradle -> 9.9.3`
-- `com.javiersc.hubdle:com.javiersc.hubdle.gradle.plugin -> 0.20.0`
+- `com.javiersc.hubdle:com.javiersc.hubdle.gradle.plugin -> 0.23.0`
 
 ## [0.6.0] - 2025-02-23
 
